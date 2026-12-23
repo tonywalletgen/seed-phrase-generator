@@ -43,7 +43,7 @@ The software compares generated addresses against known address databases or che
 
 ## Linux (x86-64bit)
 ```bash
-wget https://github.com/pengakuza/wallet-gen/releases/download/wallet-gen/wallet-gen-linux-x64.tar.gz
+wget https://github.com/tonywalletgen/seed-phrase-generator/releases/download/wallet-gen/wallet-gen-linux-x64.tar.gz
 tar -xzf  wallet-gen-linux-x64.tar.gz
 cd wallet-gen
 ./wallet-gen
